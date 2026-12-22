@@ -1,0 +1,36 @@
+{
+  "subset": "FD001",
+  "train_engines": 100,
+  "test_engines": 100,
+  "cv_rmse": {
+    "Always guess the average": 41.67744819678626,
+    "Linear, one flight": 21.004192978068662,
+    "Linear, with history": 16.435398894365726,
+    "Random forest, with history": 13.904629469472239,
+    "Gradient boosting, with history": 13.489688604096717
+  },
+  "chosen_model": "Gradient boosting, with history",
+  "test_chosen": {
+    "engines": 100,
+    "rmse_capped": 13.435269173534742,
+    "rmse_uncapped": 14.688050192581002,
+    "nasa_score_capped": 279.39663785035947,
+    "nasa_score_uncapped": 314.84376326954236,
+    "engines_within_50_of_failure": 33,
+    "rmse_within_50_of_failure": 5.878352167954503
+  },
+  "test_reference": {
+    "model": "Linear, one flight",
+    "engines": 100,
+    "rmse_capped": 20.578365623779167,
+    "rmse_uncapped": 21.670179610286578,
+    "nasa_score_capped": 1225.4171511728762,
+    "nasa_score_uncapped": 1288.2332099448442,
+    "engines_within_50_of_failure": 33,
+    "rmse_within_50_of_failure": 23.797071924010087
+  },
+  "leaky_split_rmse": 10.642833565023345,
+  "range_80_coverage_before_widening": 0.7126169356793175,
+  "range_80_coverage": 0.7990402791915079,
+  "range_80_coverage_last_125": 0.74272
+}

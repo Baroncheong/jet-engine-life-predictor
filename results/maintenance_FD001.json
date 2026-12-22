@@ -1,0 +1,131 @@
+{
+  "engines": 100,
+  "notice_flights": 10,
+  "planned_cost": 1,
+  "by_failure_cost": {
+    "2": {
+      "run_to_failure": {
+        "mean_flights_per_overhaul": 206.31,
+        "failures": 100,
+        "cost_per_1000_flights": 9.69414958072803
+      },
+      "fixed_age": {
+        "settings_per_fold": [
+          152,
+          152,
+          152,
+          152,
+          153
+        ],
+        "mean_flights_per_overhaul": 151.37,
+        "failures": 8,
+        "cost_per_1000_flights": 7.134835172094867
+      },
+      "model_alarm": {
+        "settings_per_fold": [
+          20,
+          20,
+          20,
+          17,
+          18
+        ],
+        "mean_flights_per_overhaul": 196.63,
+        "failures": 2,
+        "cost_per_1000_flights": 5.187407821797285
+      }
+    },
+    "5": {
+      "run_to_failure": {
+        "mean_flights_per_overhaul": 206.31,
+        "failures": 100,
+        "cost_per_1000_flights": 24.235373951820076
+      },
+      "fixed_age": {
+        "settings_per_fold": [
+          134,
+          146,
+          134,
+          134,
+          134
+        ],
+        "mean_flights_per_overhaul": 136.14,
+        "failures": 3,
+        "cost_per_1000_flights": 8.2268253268694
+      },
+      "model_alarm": {
+        "settings_per_fold": [
+          20,
+          20,
+          20,
+          20,
+          18
+        ],
+        "mean_flights_per_overhaul": 196.12,
+        "failures": 1,
+        "cost_per_1000_flights": 5.30287579033245
+      }
+    },
+    "10": {
+      "run_to_failure": {
+        "mean_flights_per_overhaul": 206.31,
+        "failures": 100,
+        "cost_per_1000_flights": 48.47074790364015
+      },
+      "fixed_age": {
+        "settings_per_fold": [
+          127,
+          127,
+          134,
+          127,
+          127
+        ],
+        "mean_flights_per_overhaul": 128.34,
+        "failures": 1,
+        "cost_per_1000_flights": 8.493065295309336
+      },
+      "model_alarm": {
+        "settings_per_fold": [
+          20,
+          20,
+          20,
+          20,
+          18
+        ],
+        "mean_flights_per_overhaul": 196.12,
+        "failures": 1,
+        "cost_per_1000_flights": 5.5578217417907405
+      }
+    },
+    "20": {
+      "run_to_failure": {
+        "mean_flights_per_overhaul": 206.31,
+        "failures": 100,
+        "cost_per_1000_flights": 96.9414958072803
+      },
+      "fixed_age": {
+        "settings_per_fold": [
+          127,
+          127,
+          134,
+          127,
+          127
+        ],
+        "mean_flights_per_overhaul": 128.34,
+        "failures": 1,
+        "cost_per_1000_flights": 9.272245597631292
+      },
+      "model_alarm": {
+        "settings_per_fold": [
+          20,
+          20,
+          20,
+          20,
+          18
+        ],
+        "mean_flights_per_overhaul": 196.12,
+        "failures": 1,
+        "cost_per_1000_flights": 6.067713644707322
+      }
+    }
+  }
+}
