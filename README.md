@@ -2,6 +2,8 @@
 
 Predicts how many flights a turbofan engine has left from its sensor readings, and works out what that prediction is worth to a maintenance team.
 
+**[Try the live demo](https://baroncheong.github.io/jet-engine-life-predictor/)**
+
 ![An engine's predicted life against the truth](docs/screenshot.png)
 
 **Main result.** On 100 simulated engines, overhauling when the model raises an alarm cost 36% less per flight than overhauling every engine at a fixed age. Engines flew 196 flights per overhaul instead of 136, with 1 failure instead of 3. This assumes a failure costs five planned overhauls and that an overhaul needs 10 flights' notice.
@@ -68,7 +70,7 @@ python download_data.py       # NASA's data into data/
 python train.py               # a few minutes; add --subset FD001 for a quick run
 python maintenance_study.py
 python build_web.py
-python -m http.server -d web  # then open http://localhost:8000
+python -m http.server -d docs  # then open http://localhost:8000
 pytest                        # does not need the data
 ```
 

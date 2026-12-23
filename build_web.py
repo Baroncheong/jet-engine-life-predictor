@@ -8,7 +8,7 @@ from pathlib import Path
 import pandas as pd
 
 ROOT = Path(__file__).parent
-RESULTS, WEB = ROOT / "results", ROOT / "web"
+RESULTS, WEB = ROOT / "results", ROOT / "docs"
 
 table = pd.read_csv(RESULTS / "FD001_predictions.csv")
 engines = [

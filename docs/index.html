@@ -166,5 +166,5 @@ function dots(){
 }
 show();policies();
 const ro=new ResizeObserver(()=>{drawLife();dots()});ro.observe($('life'));ro.observe($('dots'));
-}catch(e){$('note').textContent='The results could not be loaded. If you opened this file directly, run "python -m http.server" in the web folder instead.';console.error(e)}
+}catch(e){$('note').textContent='The results could not be loaded. If you opened this file directly, run "python -m http.server" in the docs folder instead.';console.error(e)}
 </script></body></html>
